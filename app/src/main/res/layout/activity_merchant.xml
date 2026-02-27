@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <!-- TOP BAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_back"
+            app:tint="#212121"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="Merchants"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#212121"/>
+    </LinearLayout>
+
+    <!-- SUB TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Utility Bills"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#757575"/>
+
+    <!-- MERCHANT LIST -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="vertical">
+
+        <!-- OPTCL -->
+        <include
+            android:id="@+id/btnOptcl"
+            layout="@layout/item_merchant"/>
+
+        <!-- LESCO -->
+        <include
+            android:id="@+id/btnLesco"
+            layout="@layout/item_merchant"/>
+
+        <!-- SNGPL -->
+        <include
+            android:id="@+id/btnSngpl"
+            layout="@layout/item_merchant"/>
+
+    </LinearLayout>
+
+</LinearLayout>
